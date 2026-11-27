@@ -1,0 +1,6 @@
+Modelo,CV_RMSE_USD,CV_RMSE_std_USD,Mejores_hiperparametros,MAE_USD,RMSE_USD,R2
+Gradient Boosting,25184.02040143208,7084.323502946129,"{""estimator__learning_rate"": 0.1, ""estimator__max_depth"": 3, ""estimator__n_estimators"": 100}",15470.644228291103,27065.263674256337,0.9086343475499395
+Random Forest,26372.705098242917,5499.8438985382545,"{""estimator__max_depth"": null, ""estimator__max_features"": 0.8, ""estimator__min_samples_leaf"": 2}",,,
+Ridge,28795.63342550562,9327.056237572942,"{""estimator__alpha"": 0.1}",,,
+Árbol de decisión,34261.031906074495,3945.1562108365856,"{""estimator__max_depth"": 10, ""estimator__min_samples_leaf"": 10}",,,
+Baseline mediana,,,,63838.10068259386,94322.62486574918,-0.10966066411249265
